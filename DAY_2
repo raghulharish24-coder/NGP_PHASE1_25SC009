@@ -47,3 +47,136 @@ public class Main
 		sc.close();
 	}
 }
+
+5.CHECK GIVEN NUMBER EQUALS TO ZERO
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int a = sc.nextInt();
+	    if(a==0)
+	    System.out.printf("%d       Equal",a);
+	    else
+	    System.out.printf("%d       Not Equal",a);
+	    sc.close();
+	}
+}
+
+ 6.GREATEST OF THE TWO INPUT
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int a = sc.nextInt();
+	    int b = sc.nextInt();
+	    if (a>b)
+	    System.out.printf("%d is the greater ",a);
+	    else 
+	    System.out.printf("%d is the greater",b);
+	    sc.close();
+	}
+}
+
+7.FIND THE POSITIVE AND NEGATIVE NUMBER
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int a = sc.nextInt();
+	    if(a >0)
+	    System.out.println(a+"  Positive");
+	    else if(a==0)
+	    System.out.println(a+"  Zero");
+	    else
+	    System.out.println(a+"  Negative");
+	    
+	    sc.close();
+	}
+}
+
+8.CHECK DIVISIBLE BY 3 OR NOT
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int a = sc.nextInt();
+	    int rem = a%3;
+	    if(a%3==0)
+	    System.out.println(a+"  dIVISIBLE BY 3");
+	    else
+	    System.out.printf("%d  NOT DIVISIBLE BY 3 AND REMAINDER IS %d",a,rem);
+	    
+	    sc.close();
+	}
+}
+9.IF DIV BY 3 PRINT HI ELSE IF DIV 5 PRINT HELLO IF DIV BY BOTH PRINT HI AND HELLO
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int a = sc.nextInt();
+	    if(a%3 ==0 & a%5==0){
+	    System.out.println("HiHello");
+	    }else if(a%5==0){
+	    System.out.println("Hello");
+	    }else if(a%3 ==0 ){
+	    System.out.println("Hi");
+	    }
+	    sc.close();
+	}
+}
+
+10.LEAP YEAR OR NOT
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int a = sc.nextInt();
+	    if( a %4 ==0 && a %100 != 0 || a%400 == 0){
+	    System.out.println(a+"Is a leap year");
+	    }else{
+	    System.out.println(a+"IS not a leap year");
+	    }
+	    sc.close();
+	}
+}
+11.SCENARIO
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int charge = sc.nextInt();
+	    int bill = 0;
+	    if(charge <=100){
+	        bill=(charge*10);
+	    }
+	    else if (charge >100 && charge <=200){
+	        bill = (100*10)+((charge-100)*15);
+	    }
+	    else if (charge >200 && charge <=200){
+	        bill = (100*10)+(100*15)+(charge - 200)*20;
+	    }
+	    else{
+	        bill =(100*10)+(100*15)+(100*20)+(charge -300)*25;
+	        
+	    }
+	    System.out.println("BILL IS :"+bill);
+	    sc.close();
+	            
+	    }
+	}
+
