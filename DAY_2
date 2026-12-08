@@ -1,4 +1,5 @@
 1.USING ESCAPE SEQUENCE
+
 class Main
 {
 	public static void main(String[] args) {
@@ -6,3 +7,16 @@ class Main
 	}
 }
 
+2.UNIT DIGIT
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    long a = sc.nextLong();
+		System.out.println(a);
+		System.out.println(a%10);
+		sc.close();
+	}
+}
