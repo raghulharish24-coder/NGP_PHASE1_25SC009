@@ -137,7 +137,107 @@ public class Main {
     }
 }
 
-7.
+7.MULTILICATION TABLE
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int h = sc.nextInt();
+        int a = sc.nextInt();
+        int value = 0;
+
+        for (int i = 1; i <= h; i++) {
+            value = i * a; // value = value + ans    (WITHOUT USING THE * OPERATOR)
+            System.out.println(i + "*" + a + "=" + value);
+        }
+
+        sc.close();
+    }
+}
+
+8.COUNT THE NO OF DIGITS 
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int h = sc.nextInt();
+        int c = 0;
+        while(h!=0){
+            h=h/10;
+            c++;
+        }
+        System.out.println(c);
+        sc.close();
+    }
+}
+
+9.SUM OF DIGITS
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int h = sc.nextInt();
+        int c = 0;
+        while(h!=0){
+            h=h/10;
+            c++;
+        }
+        System.out.println(c);
+        sc.close();
+    }
+}
+
+10.REVERSE A NUMBER
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int h = sc.nextInt();
+        int REV= 0;
+        while (h!=0){
+            REV = REV*10 +h%10;
+            h=h/10;
+        }
+        System.out.println(REV);
+        sc.close();
+    }
+}
+
+11.OCCURENCE OF THE SPECIFIC NUMBER
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        int REV;
+        int count = 0;
+
+        while (a != 0) {
+            REV = a % 10;
+            if (REV == b) { // Removed the semicolon here
+                count += 1;
+            }
+            a = a / 10;
+        }
+
+        System.out.println(count);
+        sc.close();
+    }
+}
+
+
+
 
 
 
