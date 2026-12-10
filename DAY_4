@@ -1,0 +1,177 @@
+1.COUNT THE PRIME DIGITS
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int count = 0;
+	    int n = sc.nextInt(); 
+		while(n!=0){
+		    int d = n%10;
+		    if(d==2 ||d==3 ||d==5 || d==7)
+		    count=count+1;
+		    n=n/10;
+		}
+		System.out.println(count);
+	}
+}
+
+2.PRIME NUMBERS
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int count = 0;
+	    int d = sc.nextInt();
+      if(n<=1)
+      return ;
+	    for(int i=2;i<=d/2;i++){
+	        if(d%i==0){
+	        count++;
+	        break;
+	        }
+	    }
+	    if(count==1){
+	        System.out.println(" is not a prime number");
+	    }
+	    else{
+	        System.out.println(" is a prime number");
+	    }
+	
+		sc.close();
+	}
+}
+
+3.PRIME NUMNBER WITHIN THE GIVEN RANGE
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int count = 0;
+        int d = sc.nextInt();
+        int j = sc.nextInt();
+        for(int s = d; s <= j; s++) {
+            count = 0;
+            for(int i = 2; i <= s/2; i++) {
+                if(s % i == 0) {
+                    count++;
+                    break;
+                }
+            }if(count == 0) {
+                System.out.print(s+ " ");
+            }
+        }
+
+        sc.close();
+    }
+}
+
+4.PERFECT NUMBER
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int d = sc.nextInt();
+        
+        int sum = 0;
+        for(int i=1;i<d;i++){
+            if(d%i==0){
+            sum += i;}
+            
+        }
+            if(sum == d) {
+                System.out.print(d+ " is a perfect number");
+            }
+            else
+            System.out.print(d+ " is a not perfect number");
+
+        sc.close();
+    }
+}
+7.ARMSTRONG NUMBER
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        
+        int original = n;
+        int temp = n;
+        int count = 0, sum = 0;
+
+        while (n != 0) {
+            n = n / 10;
+            count++;
+        }
+
+        while (temp != 0) {
+            int d = temp % 10;
+            sum = sum + (int) Math.pow(d, count);
+            temp = temp / 10;
+        }
+
+        if (sum == original) {
+            System.out.println("ARMSTRONG NUMBER");
+        } else {
+            System.out.println("NOT AN ARMSTRONG NUMBER");
+        }
+        
+        sc.close();
+    }
+}
+
+}
+
+8.STAR PRINTING
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+
+        for (int row = 0; row < n; row++, System.out.println()) {
+            for (int col = 0; col < row ; col++) {
+                System.out.print(" ");
+            }
+            for (int col = 0; col < n; col++) {
+                System.out.print("*");
+            }
+        }
+        sc.close();
+    }
+}
+9.HALF DIAMOND STAR
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+
+        for (int row = 0; row < n-1; row++, System.out.println()) {
+            for (int col = 0; col <=row ; col++) {
+                System.out.print("*");
+            }
+        }
+        for (int row = 0; row < n; row++, System.out.println()) {
+            for (int col = 0; col <n - row ; col++) {
+                System.out.print("*");
+            }
+            
+        }
+        sc.close();
+    }
+}
