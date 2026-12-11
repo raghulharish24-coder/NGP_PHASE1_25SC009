@@ -135,3 +135,57 @@ class Main{
         }
     }
 }
+
+3.REVERSE A ARRAY METHOD 2
+
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner c = new Scanner(System.in);
+        int n=c.nextInt();
+        int s = 0;
+        int e = n-1;
+        int arr[] = new int[n];
+        for(int i =0;i<n;i++){
+            arr[i] = c.nextInt();
+        }
+        while(s<e){
+            int temp = arr[s];
+            arr[s] = arr[e];
+            arr[e] = temp;
+            s++;
+            e--;
+        }
+        for(int i =0;i<n;i++){
+            System.out.print(arr[i]+" ");
+        }
+        //int c = c.sizeof()
+    }
+}
+
+4.AVG OF NUM DIV BY 2 AND 3
+
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+        Scanner c = new Scanner(System.in);
+        int n = c.nextInt();
+        int sum = 0;
+        int d = 0;
+        int arr[] = new int[n];
+        for (int i = 0; i < n; i++) {
+            arr[i] = c.nextInt();
+        }
+        for (int i = 0; i < n; i++) {
+            if (arr[i] % 2 == 0 && arr[i] % 3 == 0) {
+                sum = sum + arr[i];
+                d++;
+            }
+        }
+        System.out.println(sum);
+        float ans = (float) sum / d;
+        System.out.printf("%.2f", ans);
+    }
+}
+
+5.
