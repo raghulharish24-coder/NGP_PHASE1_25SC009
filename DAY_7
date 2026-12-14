@@ -1,1 +1,48 @@
+1.GET THE STRING INPUT FROM USER
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    String s = sc.nextLine();
+		System.out.println(s);
+	}
+}
+2.FIND THE LENGTH OF THE STRING WITHOUT INBUILD FUNCTION
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    String s = sc.nextLine();
+	    int c =0;
+	    for(char ch : s.toCharArray())
+	    c++;
+		System.out.println(c);
+	}
+}
+OUTPUT:
+harish raghul
+13
+
+3.COUNT THE NO OF WORDS IN GIVEN STRING
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    String s = sc.nextLine().trim();
+	    int w =0;
+	    for(char ch : s.toCharArray()){
+	        if(ch ==' ')
+	        w++;
+	    }System.out.println("No of words are: "+(w+1));
+	}
+}
+OUTPUT:
+today is my day i can do anything i will be better than any one 
+No of words are: 15
 
