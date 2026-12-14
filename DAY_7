@@ -229,6 +229,47 @@ OP:
 madam
 palindrome
 
+APPEND THE STRING 
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    String s = sc.nextLine();
+	    String r = sc.nextLine();
+	    StringBuilder sc1 = new StringBuilder(s);
+	    sc1.append(r);
+	    System.out.print(sc1);
+	    
+	}
+}
+OP
+asd
+hgjf harish 
+asdhgjf harish 
+
+DELETE A STRING 
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    String s = sc.nextLine();
+	    int e = sc.nextInt();
+	    int t = sc.nextInt();
+	    StringBuilder sc1 = new StringBuilder(s);
+	    sc1.delete(e,t);
+	    System.out.print(sc1);
+	    
+	}
+}
+OP
+harishraghhul
+0
+11
+ul
 
 
 
