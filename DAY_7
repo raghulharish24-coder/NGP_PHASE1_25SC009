@@ -271,6 +271,27 @@ harishraghhul
 11
 ul
 
+DELETE AT SPECIFIC INDEX
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    String s = sc.nextLine();
+	    int e = sc.nextInt();
+	    StringBuilder sc1 = new StringBuilder(s);
+	    sc1.deleteCharAt(e);
+	    System.out.print(sc1);
+	    
+	}
+}
+OP:
+harish
+1
+hrish
+
+
 
 
 
