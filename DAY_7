@@ -179,6 +179,56 @@ BELO
 
 9.HOW MANY TIME THE CHR OCCUR IN STR
 
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    String s = sc.nextLine();
+	    int arr[]= new int[256];
+	    int freq =0;
+	    for(char ch : s.toCharArray()){
+	        arr[ch]++;
+	    }
+	   for(int i =0;i<256;i++){
+	       if(arr[i]>0)
+	       System.out.println((char)(i)+": "+arr[i]);
+	       
+	   }
+	    
+	}
+}
+OP:
+apple
+a: 1
+e: 1
+l: 1
+p: 2
+
+10.CHECK PALINDROME
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    String s = sc.nextLine();
+	    String freq ="";
+	    for(char ch : s.toCharArray()){
+	        freq = ch + freq;
+	    }
+	    System.out.println(freq);
+	   if(s.equals(freq))
+	   System.out.println("palindrome");
+	   else
+	   System.out.println("Not a palindrome");
+	    
+	}
+}
+OP:
+madam
+palindrome
+
 
 
 
