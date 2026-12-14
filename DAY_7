@@ -46,3 +46,86 @@ OUTPUT:
 today is my day i can do anything i will be better than any one 
 No of words are: 15
 
+4.NO OF THE VOWELS
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    String s = sc.nextLine().toUpperCase();
+	    int w =0;
+	    for(char ch : s.toCharArray()){
+	        if(ch == 'A'||ch == 'E'||ch == 'I'||ch == 'O'||ch == 'U')
+	        w++;
+	    }System.out.println("No of vowels are: "+w);
+	}
+}
+
+5.UPPER TO LOWER WITHOUT INBUILT
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    String s = sc.nextLine();
+	    int w =0;
+	    for(char ch : s.toCharArray()){
+	        ch+=32;
+	        System.out.print(ch);
+	        
+	    }
+	}
+}
+
+5.TOGGLE INPUT
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    String s = sc.nextLine();
+	    int w =0;
+	    for(char ch : s.toCharArray()){
+	        if(ch>=65 && ch<=96){
+	            ch+=32;
+	            System.out.print(ch);
+	        }
+	        else if(ch>=97 && ch<=126){
+	            ch-=32;
+	            System.out.print(ch);
+	        }
+	        else{
+	            System.out.print(ch);
+	        }
+	       
+	    }
+	}
+}
+OP:
+APlle is best
+apLLE IS BEST
+
+6.REVERSE A STRING
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    String s = sc.nextLine();
+	    String rev ="";
+	    for(char ch : s.toCharArray()){
+	        rev = ch + rev;
+	        
+	       
+	    }
+	    System.out.println(rev);
+	}
+}
+
+
+
+
