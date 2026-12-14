@@ -125,6 +125,60 @@ public class Main
 	    System.out.println(rev);
 	}
 }
+OP:
+SUDHARSAN
+NASRAHDUS
+
+7.PRINT THE DUPLICATE ELEMENT IN STRING
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    String s = sc.nextLine();
+	    int arr[]= new int[256];
+	    for(char ch : s.toCharArray()){
+	        arr[ch]++;
+	    }
+	   for(int i =0;i<256;i++){
+	       if(arr[i]>1)
+	       System.out.print((char)(i));
+	       
+	   }
+	    
+	}
+}
+OP:
+BOTTLE
+T
+
+8.FIND THE UNIQUE CHR IN STRING
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    String s = sc.nextLine();
+	    int arr[]= new int[256];
+	    for(char ch : s.toCharArray()){
+	        arr[ch]++;
+	    }
+	   for(int i =0;i<256;i++){
+	       if(arr[i]==1)
+	       System.out.print((char)(i));
+	       
+	   }
+	    
+	}
+}
+OP
+BOTTLE
+BELO
+
+9.HOW MANY TIME THE CHR OCCUR IN STR
+
 
 
 
