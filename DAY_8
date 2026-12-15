@@ -1,0 +1,36 @@
+1.BINARY SEARCH
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+	    int n = sc.nextInt();
+	    int arr[] = new int[n];
+	    int flag = 0;
+	    int low = 0;
+	    int high = n-1;
+	    for(int i =0;i<n;i++)
+	    arr[i] =sc.nextInt();
+	    int t = sc.nextInt();
+	    while(low<=high){
+	        int mid = (low + high)/2;
+	        if(arr[mid]==t){
+	            flag = 1;
+	            System.out.println("Element Found");
+	            break;
+	        }
+	        else if(arr[mid]<t)
+	        low = mid+1;
+	        else
+	        high = mid -1;
+	    }
+	    if(flag == 0)
+	    System.out.println("Element Not Found");
+	}
+}
+OP:
+5
+1 2 3 45 6
+5
+Element Not Found
