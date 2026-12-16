@@ -127,3 +127,31 @@ public class Main
 OP:
 34 64 7
 SIMPLE INTEREST :152
+
+6.SQUARE AND CUBE
+
+import java.util.*;
+public class Main
+{
+    int n;
+    Main(int l){
+        this.n = l;
+    }
+    void Dislay(){
+        int  sq = n*n;
+        int  cube = n*n*n;
+        
+        System.out.println("SQUARE:"+sq);
+        System.out.println("CUBE:"+cube);
+    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int l = sc.nextInt();
+	    Main obj = new Main(l);
+	    obj.Dislay();
+	}
+}
+OP:
+6
+SQUARE:36
+CUBE:216
