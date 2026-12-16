@@ -1,1 +1,129 @@
+1.CREATE AN DEFAULT COMSTRUCTOR
 
+import java.util.*;
+public class Main
+{
+     int n;
+    String name;
+    Main(){
+        System.out.println(n+" "+name);
+    }
+	public static void main(String[] args) {
+	    Main sc = new Main();
+		System.out.println("Hello World");
+	}
+}
+OP:
+0 null
+Hello World
+
+2.PARAMETERIZED CONSTRUCTOR
+
+import java.util.*;
+public class Main
+{
+    int n;
+    String name;
+    Main(int r,String ne){
+        this.n = r;
+        this.name = ne;
+        System.out.println(n+" "+name);
+    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int r = sc.nextInt();
+	    String ne = sc.nextLine();
+	    Main obj = new Main(r,ne);
+	}
+}
+OP:
+09 HARISH
+9  HARISH
+
+3.COPY CONSTRUCTOR
+
+import java.util.*;
+public class Main
+{
+    int n;
+    String name;
+    Main(int r,String ne){
+        this.n = r;
+        this.name = ne;
+    }
+    Main(Main obj){
+        obj.n=28;
+        obj.name="abc";
+        
+    }
+    void Dislay(){
+        System.out.println(n+" "+name);
+    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int r = sc.nextInt();
+	    String ne = sc.nextLine();
+	    Main obj = new Main(r,ne);
+	    Main obj1 = new Main(obj);
+	    obj.Dislay();
+	}
+}
+OP:
+23 harish
+28 abc
+
+4.AREA OF RECTANGLE 
+
+import java.util.*;
+public class Main
+{
+    int n;
+    int t;
+    Main(int l, int b){
+        this.n = l;
+        this.t = b;
+    }
+    void Dislay(){
+        System.out.println("area"+(n*t));
+    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int l = sc.nextInt();
+	    int b = sc.nextInt();
+	    Main obj = new Main(l,b);
+	    obj.Dislay();
+	}
+}
+OP:
+2 4
+area 8
+
+5.SIMPLE INTEREST 
+
+import java.util.*;
+public class Main
+{
+    int n;
+    int t;
+    int r;
+    Main(int l, int b,int a){
+        this.n = l;
+        this.t = b;
+        this.r = a;
+    }
+    void Dislay(){
+        int Si = (n*t*r)/100;
+        System.out.println("SIMPLE INTEREST :"+Si);
+    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int l = sc.nextInt();
+	    int b = sc.nextInt();
+	    int a = sc.nextInt();
+	    Main obj = new Main(l,b,a);
+	    obj.Dislay();
+	}
+}
+OP:
+34 64 7
+SIMPLE INTEREST :152
