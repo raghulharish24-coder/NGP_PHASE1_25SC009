@@ -155,3 +155,42 @@ OP:
 6
 SQUARE:36
 CUBE:216
+
+TYPES OF METHODS:
+1.METHOD WITH NO ARG & NO RETURN TYPE;
+returntype methodname(datatpye variablename)//method definition
+{
+    //set of statements
+}
+public static void main(String[] args){
+    methodname();//method calling
+}
+
+2.METHOD WITH ARG & NO RETURN TYPE;
+returntype methodname(datatype variable)//method definition
+{
+    //set of statements
+}
+public static void main(String[] args){
+    datatype variable = methodname();//method calling
+}
+
+3.METHOD WITH NO ARG & RETURN TYPE;
+returntype methodname()//method definition
+{
+    //set of statements
+    return variablename;
+}
+public static void main(String[] args){
+    datatype variable = methodname();//method calling
+}
+
+4.METHOD WITH ARG & RETURN TYPE;
+returntype methodname(datatype variable)//method definition
+{
+    //set of statements
+    return variablename;
+}
+public static void main(String[] args){
+    datatype variable = methodname();//method calling
+}
