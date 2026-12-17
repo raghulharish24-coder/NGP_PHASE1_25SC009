@@ -1,0 +1,26 @@
+INHERITENCE 
+
+1.SINGLE INHERITENCE
+
+import java.util.*;
+class dog{
+    void sound(){
+        System.out.println("BOW BOW");
+    }
+}
+class Animal extends dog{
+    void sound1(){
+        System.out.println("SOUND");
+    }
+}
+public class Main
+{
+	public static void main(String[] args) {
+		Animal a = new Animal();
+		a.sound();
+		a.sound1();
+	}
+}
+OP:
+BOW BOW
+SOUND
