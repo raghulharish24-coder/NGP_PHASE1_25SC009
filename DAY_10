@@ -259,3 +259,56 @@ OP:
 Main.java:5: error: cannot assign a value to final variable a
         a=20;
 
+BANK PROGRAM USING THE CLASS
+
+import java.util.*;
+class bankaccount{
+    private String accHol;
+    private double bal;
+    bankaccount(String name,double b){
+        this.accHol =name;
+        this.bal =b;
+    }
+    public String getaccHol(){
+        return accHol;
+    }
+    public double getbal(){
+        return bal;
+    }
+    public void deposit(double amount){
+        if(amount>0){
+            bal = bal+amount;
+            System.out.println("Amount Deposited");
+        }
+        else{
+            System.out.println("Invalid deposit amount");
+        }
+    }
+    public void withdraw(double amount){
+        if(amount >0 && amount <= bal){
+            System.out.println("Amount withdrawn Successful");
+        }
+        else
+        System.out.println("insufficient balance or invalid amount message.");
+    }
+}
+public class Main
+{
+	public static void main(String[] args) {
+		bankaccount obj = new bankaccount("harish",1393);
+		System.out.println(obj.getaccHol());
+		System.out.println(obj.getbal());
+		obj.deposit(2300);
+		System.out.println("Balance after deposit: "+obj.getbal());
+		obj.withdraw(1000);
+		System.out.println("Balance after withdraw: "+obj.getbal());
+	}
+}
+OP:
+harish
+1393.0
+Amount Deposited
+Balance after deposit: 3693.0
+Amount withdrawn Successful
+Balance after withdraw: 3693.0
+
