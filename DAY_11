@@ -1,1 +1,52 @@
+1.METHOD OVERLOADING: TYPE 1
+import java.util.*;
+public class Main
+{
+    void add(int a ,int b){
+        System.out.println(a+b);
+    }
+    void add(int a ,int b,int c){
+        System.out.println(a+b+c);
+    }
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int a = sc.nextInt();
+		int b = sc.nextInt();
+		int c = sc.nextInt();
+		Main m = new Main();
+		m.add(a,b);
+		m.add(a,b,c);
+	}
+}
+OP:
+1
+4
+5
+5
+10
 
+TPYE 2 :
+import java.util.*;
+public class Main
+{
+    void display(int a ,double b){
+        System.out.println(a+" "+b);
+    }
+    void display(float c , char s){
+        System.out.println(c+" "+s);
+    }
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int a = sc.nextInt();
+		double b = sc.nextDouble();
+		float c = sc.nextInt();
+		char s = sc.next().charAt(0);
+		Main m = new Main();
+		m.display(a,b);
+		m.display(c,s);
+	}
+}
+OP:
+5 25 45 a
+5 25.0
+45.0 a
