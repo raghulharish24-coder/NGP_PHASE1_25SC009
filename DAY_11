@@ -214,3 +214,84 @@ OP:
 Payment is Req
 PIN is req
 EXPIRY DATE is req
+
+2.QH
+A software development company is developing a Shape Area Calculation System for an educational application. 
+The application should calculate the area of different geometric shapes, including Circle, Rectangle, and Triangle.
+
+To ensure code reusability and achieve runtime polymorphism, the company decides to implement the application using Java Object-Oriented Programming concepts.
+
+Develop a Java program by fulfilling the following requirements:
+
+1. Create a parent class named Shape with a constructor to initialize the application and a method named calculateArea().
+
+2. Create three child classes named Circle, Rectangle, and Triangle that inherit the Shape class.
+
+3. Implement method overriding by overriding the calculateArea() method in all three child classes using their respective area formulas.
+
+4. Use parameterized constructors in the child classes to initialize the dimensions of each shape.
+
+5. Get the required dimensions (radius, length, breadth, base, and height) from the user using the Scanner class.
+
+6. Create objects for all three child classes and pass the user-entered values through their constructors.
+
+7. Invoke the overridden calculateArea() method using the respective objects to calculate and display the area of each shape.
+
+ANSWER:
+import java.util.*;
+class shape{
+    void calculatearea(){
+        System.out.println("-----CALCUALTION OF THE AREA OF SHAPES-----------");
+        System.out.println();
+    }
+}
+class circle extends shape{
+    void calculatearea(int r){
+        System.out.println("Area of the Circle: "+(3.14*r*r));
+    }
+}
+class rectangle extends shape{
+    void calculatearea(int l,int b){
+        System.out.println("Area of the Rectangle: "+(l*b));
+    }
+}
+class triangle extends shape{
+    void calculatearea(int h){
+        System.out.println("Area of the Triangle: "+(0.5*h));
+    }
+}
+class Main{
+    public static void main(String [] args){
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter Radius of the Circle:");
+        int r = sc.nextInt();
+        System.out.println("Enter Length of the Rectangle:");
+        int l = sc.nextInt();
+        System.out.println("Enter Breadth of the Rectangle:");
+        int b = sc.nextInt();
+        System.out.println("Enter Height of the Triangle:");
+        int h = sc.nextInt();
+        shape g = new shape();
+        g.calculatearea();
+        circle s = new circle();
+        s.calculatearea(r);
+        rectangle d = new rectangle();
+        d.calculatearea(l,b);
+        triangle e = new triangle();
+        e.calculatearea(h);
+    }
+}
+OP:
+Enter Radius of the Circle:
+8
+Enter Length of the Rectangle:
+7
+Enter Breadth of the Rectangle:
+8
+Enter Height of the Triangle:
+60
+-----CALCUALTION OF THE AREA OF SHAPES-----------
+
+Area of the Circle: 200.96
+Area of the Rectangle: 56
+Area of the Triangle: 30.0
