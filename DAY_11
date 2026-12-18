@@ -352,3 +352,28 @@ class Main{
 OP:
 Clarity is good
 Sound is a clear without noise
+
+
+import java.util.*;
+interface Payment{
+     void pay(double amount);
+}
+class googlepay implements Payment{
+    public void pay(double amount){
+        System.out.println("Payment using GooglePay");
+        System.out.println("Amount paid:"+amount);
+    }
+}
+class creditcard implements Payment{
+    public void pay(double amount){
+        System.out.println("Payment using creditcard");
+        System.out.println("Amount paid:"+amount);
+    }
+}
+
+class Main{
+    public static void main(String[]args)
+{
+    Scanner sc = new Scanner(System.in);
+    int n = sc.nextInt()
+}}
