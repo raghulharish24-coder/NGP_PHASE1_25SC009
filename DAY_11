@@ -295,3 +295,60 @@ Enter Height of the Triangle:
 Area of the Circle: 200.96
 Area of the Rectangle: 56
 Area of the Triangle: 30.0
+
+ABSTRACT CLASS
+
+abstract class vehicle 
+{
+    abstract void start();
+}
+class car extends vehicle
+{
+    void start(){
+        System.out.println("car starts by using key");
+    }
+}
+class bike extends vehicle{
+    void start(){
+        System.out.println("Bike starts by using selfstart");
+    }
+}
+class Main{
+    public static void main(String [] args){
+        car sc = new car();
+    sc.start();
+    bike se = new bike();
+    se.start();
+    
+    }
+}
+OP:
+car starts by using key
+Bike starts by using selfstart
+
+INTERFACE
+
+interface camera{
+    void photo();
+}
+interface music{
+    void playsongs();
+}
+class vivo implements camera,music{
+    public void photo(){
+        System.out.println("Clarity is good");
+    }
+    public void playsongs(){
+        System.out.println("Sound is a clear without noise");
+    }
+}
+class Main{
+    public static void main(String[]args)
+{
+    vivo x200 = new vivo();
+    x200.photo();
+    x200.playsongs();
+}}
+OP:
+Clarity is good
+Sound is a clear without noise
