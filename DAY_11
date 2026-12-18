@@ -182,3 +182,35 @@ Enter the Mark3:
 Student Name: HARISH RAGHUL M
 Register Number: 9
 Total Marks: 297
+
+2.OVERRIDING 
+import java.util.*;
+class payment{
+    void pay(){
+        System.out.println("Payment is Req");
+    }
+}
+class gpay extends payment{
+    void pay(){
+        System.out.println("PIN is req");
+    }
+}
+class creditcard extends gpay{
+    void pay(){
+        System.out.println("EXPIRY DATE is req");
+    }
+}
+class Main{
+    public static void main(String [] args){
+        payment g = new payment();
+        g.pay();
+        payment s = new gpay();
+        s.pay();
+        payment d = new creditcard();
+        d.pay();
+    }
+}
+OP:
+Payment is Req
+PIN is req
+EXPIRY DATE is req
