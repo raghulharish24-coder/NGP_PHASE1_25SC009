@@ -1,4 +1,5 @@
-1.METHOD OVERLOADING: TYPE 1
+1.METHOD OVERLOADING: 
+TYPE 1: DIFFERERNT NO OF PARAMETERS
 import java.util.*;
 public class Main
 {
@@ -25,7 +26,7 @@ OP:
 5
 10
 
-TPYE 2 :
+TYPE 2 : DIFFERENT TYPES OF PARAMETER
 import java.util.*;
 public class Main
 {
@@ -50,3 +51,27 @@ OP:
 5 25 45 a
 5 25.0
 45.0 a
+
+TYPE 3 - DIFFERENT ORDER OF PARAMETER
+import java.util.*;
+public class Main
+{
+    void display(int a ,double b){
+        System.out.println(a+" "+b);
+    }
+    void display(double b , int a){
+        System.out.println(b+" "+a);
+    }
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int a = sc.nextInt();
+		double b = sc.nextDouble();
+		Main m = new Main();
+		m.display(a,b);
+		m.display(b,a);
+	}
+}
+OP:
+4 5.22
+4 5.22
+5.22 4
