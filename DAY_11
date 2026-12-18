@@ -256,8 +256,8 @@ class rectangle extends shape{
     }
 }
 class triangle extends shape{
-    void calculatearea(int h){
-        System.out.println("Area of the Triangle: "+(0.5*h));
+    void calculatearea(int h,int b){
+        System.out.println("Area of the Triangle: "+(0.5*b*h));
     }
 }
 class Main{
@@ -278,7 +278,7 @@ class Main{
         rectangle d = new rectangle();
         d.calculatearea(l,b);
         triangle e = new triangle();
-        e.calculatearea(h);
+        e.calculatearea(b,h);
     }
 }
 OP:
