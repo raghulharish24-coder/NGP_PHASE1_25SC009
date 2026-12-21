@@ -144,3 +144,164 @@ OP:
 [10, 15, 3, 4, 5]
 [15, 3, 4, 5]
 4
+
+7.ISEMPTY AND CONTAINS AND DISPLAY THE INDEX OF SPECIFIC ELEMENT
+import java.util.*;
+ public class Main
+{
+	public static void main(String[] args) {
+		ArrayList obj = new ArrayList();
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		for(int i=0;i<n;i++){
+		    obj.add(sc.nextInt());
+		}
+		System.out.println(obj);
+		obj.remove(Integer.valueOf(10));
+		System.out.println(obj);
+		System.out.println(obj.contains(20));
+		obj.clear();
+		System.out.println(obj);
+		System.out.println(obj.isEmpty());
+		System.out.println(obj.indexOf(20));	
+	}
+}
+OP:
+5
+10 20 30 40 50
+[10, 20, 30, 40, 50]
+[20, 30, 40, 50]
+true
+[]
+true
+1
+
+LINKEDLIST QH
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+
+        LinkedList<Integer> obj = new LinkedList<>();
+        System.out.println("1. add() - Adds elements");
+        obj.add(10);
+        obj.add(20);
+        System.out.println(obj);
+        System.out.println("\n2. addFirst() - Adds at beginning");
+        obj.addFirst(5);
+        System.out.println(obj);
+        System.out.println("\n3. addLast() - Adds at end");
+        obj.addLast(30);
+        System.out.println(obj);
+        System.out.println("\n4. get() - Access element using index");
+        System.out.println(obj.get(1));
+        System.out.println("\n5. getFirst() - Returns first element");
+        System.out.println(obj.getFirst());
+        System.out.println("\n6. getLast() - Returns last element");
+        System.out.println(obj.getLast());
+        System.out.println("\n7. set() - Updates an element");
+        obj.set(1, 100);
+        System.out.println(obj);
+        System.out.println("\n8. remove() - Removes using index");
+        obj.remove(2);
+        System.out.println(obj);
+        System.out.println("\n9. removeFirst() - Removes first element");
+        obj.removeFirst();
+        System.out.println(obj);
+        System.out.println("\n10. removeLast() - Removes last element");
+        obj.removeLast();
+        System.out.println(obj);
+        System.out.println("\n11. contains() - Checks element");
+        System.out.println(obj.contains(100));
+        System.out.println("\n12. size() - Returns total elements");
+        System.out.println(obj.size());
+        System.out.println("\n13. clear() - Removes all elements");
+        obj.clear();
+        System.out.println(obj);
+        System.out.println("\n14. isEmpty() - Checks whether list is empty");
+        System.out.println(obj.isEmpty());
+    }
+}
+OP:
+1. add() - Adds elements
+[10, 20]
+
+2. addFirst() - Adds at beginning
+[5, 10, 20]
+
+3. addLast() - Adds at end
+[5, 10, 20, 30]
+
+4. get() - Access element using index
+10
+
+5. getFirst() - Returns first element
+5
+
+6. getLast() - Returns last element
+30
+
+7. set() - Updates an element
+[5, 100, 20, 30]
+
+8. remove() - Removes using index
+[5, 100, 30]
+
+9. removeFirst() - Removes first element
+[100, 30]
+
+10. removeLast() - Removes last element
+[100]
+
+11. contains() - Checks element
+true
+
+12. size() - Returns total elements
+1
+
+13. clear() - Removes all elements
+[]
+
+14. isEmpty() - Checks whether list is empty
+true
+
+import java.util.*;
+class Student{
+  public static void main (String[] args) {
+      Scanner sc = new Scanner(System.in);
+      ArrayList<Integer> obj= new ArrayList();
+      int total =0;
+      int n = sc.nextInt();
+      System.out.println("Enter the "+n+" subject Marks");
+      for(int i =0;i<n;i++){
+          obj.add(sc.nextInt());
+      }
+      System.out.println("Student Marks:");
+      System.out.println();
+      for(int marks:obj){
+          System.out.println(marks+" ");
+          total +=marks; 
+      }
+      System.out.println("Total Marks "+total);
+      double avg = total/n;
+      System.out.println(avg);
+  }
+}
+OP:
+5
+Enter the 5 subject Marks
+80
+90
+75
+60
+85
+Student Marks:
+
+80 
+90 
+75 
+60 
+85 
+Total Marks 390
+78.0
