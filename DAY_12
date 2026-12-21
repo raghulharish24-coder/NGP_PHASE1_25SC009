@@ -389,3 +389,109 @@ Discount: 20%
 Discount Amount : 1000.0
 
 Final Bill Amount: Rs. 4000.0
+
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    Stack<Integer> st= new Stack();
+		System.out.println("Adds an element to the top of the stack.");
+	    st.push(10);
+	    st.push(20);
+	    st.push(30);
+	    System.out.println("Removes and returns the top element. ");
+	    st.pop();
+	    System.out.println(st);
+	    System.out.println();
+	    System.out.println("Returns the top element without removing it.");
+	    st.peek();
+	    System.out.println(st);
+	    System.out.println();
+	    System.out.println("Checks whether the stack is empty.");
+	    st.empty();
+	    System.out.println(st);
+	    System.out.println();
+	    System.out.println("Returns the position of an element from the top (1-based).");
+	    st.search(10);
+	    System.out.println(st);
+	    System.out.println();
+		System.out.println("Adds an element to the end (inherited from Vector).");
+		st.add(40);
+		System.out.println(st);
+	    System.out.println();
+		System.out.println("Returns the element at the specified index.");
+		st.get(1);
+		System.out.println(st);
+	    System.out.println();
+		System.out.println("Updates an element.");
+		st.set(1, 100);System.out.println(st);
+	    System.out.println(); 
+		System.out.println("Checks whether an element exists.");
+		st.contains(100);
+		System.out.println(st);
+	    System.out.println();
+		System.out.println("Removes an element using its index.");
+		st.remove(1);
+		System.out.println(st);
+	    System.out.println();
+		System.out.println("Removes the specified element. ");
+		st.remove(Integer.valueOf(40));
+		System.out.println(st);
+	    System.out.println();
+		System.out.println("Removes all elements. ");
+		st.clear(); 
+		System.out.println(st);
+	    System.out.println();
+		System.out.println("Returns the number of elements.");
+		st.size();
+		System.out.println(st);
+	    System.out.println();
+		System.out.println("Checks whether the stack is empty. ");
+		st.isEmpty();
+		System.out.println(st);
+	    System.out.println();
+		
+	}
+}
+OP:
+Adds an element to the top of the stack.
+Removes and returns the top element. 
+[10, 20]
+
+Returns the top element without removing it.
+[10, 20]
+
+Checks whether the stack is empty.
+[10, 20]
+
+Returns the position of an element from the top (1-based).
+[10, 20]
+
+Adds an element to the end (inherited from Vector).
+[10, 20, 40]
+
+Returns the element at the specified index.
+[10, 20, 40]
+
+Updates an element.
+[10, 100, 40]
+
+Checks whether an element exists.
+[10, 100, 40]
+
+Removes an element using its index.
+[10, 40]
+
+Removes the specified element. 
+[10]
+
+Removes all elements. 
+[]
+
+Returns the number of elements.
+[]
+
+Checks whether the stack is empty. 
+[]
