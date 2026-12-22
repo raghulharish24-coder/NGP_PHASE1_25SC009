@@ -322,3 +322,63 @@ descendingSet
 [40, 20, 10]
  subSet
 [10, 20]
+
+QUEUE
+
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        Queue<Integer> q = new LinkedList<>();
+        System.out.println("ADD THE ELEMENT");
+        q.add(10);
+        q.add(20);
+        q.add(30);
+        System.out.println(q);
+        System.out.println("ADD USING OFFER");
+        q.offer(1);
+        q.offer(2);
+        q.offer(3);
+        System.out.println(q);
+        System.out.println("REMOVES THE ELEMENT");
+        q.remove();
+        System.out.println(q);
+        System.out.println("Removes and returns the first element. Returns null if the queue is empty.");
+        q.poll();
+        System.out.println(q);
+        System.out.println("Returns the first element without removing it. Throws an exception if the queue is empty.");
+        q.element();
+        System.out.println(q);
+        System.out.println("Returns the first element without removing it. Returns null if the queue is empty.");
+        System.out.println(q.peek());
+        System.out.println("Returns the total number of elements present in the queue.");
+        System.out.println(q.size());
+        System.out.println("Checks whether the queue is empty. Returns true if empty, otherwise false.");
+        System.out.println(q.isEmpty());
+        System.out.println("Checks whether the specified element is present in the queue.");
+        System.out.println(q.contains(30));
+        q.clear();
+        System.out.println(q);
+        
+    }
+}
+OP:
+ADD THE ELEMENT
+[10, 20, 30]
+ADD USING OFFER
+[10, 20, 30, 1, 2, 3]
+REMOVES THE ELEMENT
+[20, 30, 1, 2, 3]
+Removes and returns the first element. Returns null if the queue is empty.
+[30, 1, 2, 3]
+Returns the first element without removing it. Throws an exception if the queue is empty.
+[30, 1, 2, 3]
+Returns the first element without removing it. Returns null if the queue is empty.
+30
+Returns the total number of elements present in the queue.
+4
+Checks whether the queue is empty. Returns true if empty, otherwise false.
+false
+Checks whether the specified element is present in the queue.
+true
+[]
