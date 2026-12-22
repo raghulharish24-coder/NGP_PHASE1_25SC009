@@ -184,3 +184,141 @@ Returns an iterator to traverse the elements present in the HashSet.
 10
 20
 30
+
+3.TREESET
+
+import java.util.*;
+public class Main
+{   
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    TreeSet<Integer> ts = new TreeSet<>();
+	    int n = sc.nextInt();
+	    int a[] = new int[n];
+	    for(int i =0;i<n;i++){
+	        ts.add(sc.nextInt());
+	    }
+	    System.out.print(ts);
+	    
+	}
+}
+OP:
+5
+9 8 7 4 5
+[4, 5, 7, 8, 9]
+
+4.TREESET 20 Function
+
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        TreeSet<Integer> t = new TreeSet<>();
+        System.out.println("Add element");
+        t.add(20);
+        t.add(30);
+        t.add(10);
+        System.out.println(t);
+        System.out.println("Remove Element");
+        t.remove(10);
+        System.out.println(t);
+        System.out.println("check if it is there or not");
+        System.out.println(t.contains(20));
+        System.out.println("Size :");
+        System.out.println(t.size());
+        System.out.println("Isempty or not :");
+        System.out.println(t.isEmpty());
+        System.out.println("Clear all the element using clear");
+        t.clear();
+        System.out.println(t);
+        TreeSet<Integer> te = new TreeSet<>();
+        te.add(20);
+        te.add(40);
+        t.add(10);
+        t.add(20);
+        t.add(30);
+        t.addAll(te);
+        System.out.println("Add the two trees");
+        System.out.println(t);
+        System.out.println(te);
+        System.out.println(t);
+        System.out.println("Remove all element of 1 which is present 2");
+        t.removeAll(te);
+        System.out.println(t);
+        System.out.println("Retain all ");
+        t.retainAll(te);
+        System.out.println(t);
+        Iterator<Integer> it = t.iterator();
+        while(it.hasNext()){
+            System.out.println(it.next());
+        }
+        t.add(30);
+        t.add(10);
+        t.add(20);
+        System.out.println("the first element");
+        System.out.println(t.first());
+        System.out.println("the last element");
+        System.out.println(t.last());
+        System.out.println("the highest element");
+        System.out.println(t.higher(20));
+        System.out.println("the lowest element");
+        System.out.println(t.lower(20));
+        System.out.println("the Ceiling element");
+        System.out.println(t.ceiling(15));
+        System.out.println("the floor element");
+        System.out.println(t.floor(15));
+        System.out.println("the Pollfirst element");
+        System.out.println(t.pollFirst());
+        System.out.println("the PollLast element");
+        System.out.println(t.pollLast());
+        System.out.println("descendingSet");
+        t.add(10);
+        t.add(40);
+        System.out.println(t.descendingSet());
+        System.out.println(" subSet");
+        System.out.println(t.subSet(10, 30));
+        
+        
+    }
+}
+OP:
+Add element
+[10, 20, 30]
+Remove Element
+[20, 30]
+check if it is there or not
+true
+Size :
+2
+Isempty or not :
+false
+Clear all the element using clear
+[]
+Add the two trees
+[10, 20, 30, 40]
+[20, 40]
+[10, 20, 30, 40]
+Remove all element of 1 which is present 2
+[10, 30]
+Retain all 
+[]
+the first element
+10
+the last element
+30
+the highest element
+30
+the lowest element
+10
+the Ceiling element
+20
+the floor element
+10
+the Pollfirst element
+10
+the PollLast element
+30
+descendingSet
+[40, 20, 10]
+ subSet
+[10, 20]
