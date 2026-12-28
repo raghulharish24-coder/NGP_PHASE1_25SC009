@@ -394,3 +394,125 @@ public class Main
 OP:
 1 2 3 4 5 -1
 5 4 3 2 1 
+
+7.REVERSE DLL USING SCENARIO
+import java.util.*;
+class Node{
+    int data;
+    Node next,pre;
+    Node(int d){
+        this.data = d;
+        this.next = null;
+        this.pre = null;
+    }
+    
+}
+public class Main
+{
+    Node head, tail;
+    void insert(int d){
+        Node n = new Node(d);
+        if(head == null){
+            head = n;
+            tail = n;
+        }
+        else{
+            tail.next = n;
+            n.pre = tail;
+            tail = n;
+        }
+        
+    }
+    void display(){
+        if(head == null){
+            System.out.println("EMPTY LINKED LIST");
+            return;
+        }
+        else{
+            Node tail = head;
+            while(tail.next!=null){
+                tail = tail.next;
+            }
+            while(tail!=null){
+                System.out.print(tail.data+" ");
+                tail = tail.pre;
+            }
+        }
+    }
+	public static void main(String[] args) {
+	Scanner sc = new Scanner(System.in);
+	int n  = sc.nextInt();
+	Main m = new Main();
+	for(int i =0;i<n;i++){
+	    int d = sc.nextInt();
+	    m.insert(d);
+	}
+	m.display();
+	}
+}
+OP:
+5
+1 2 3 4 5
+5 4 3 2 1 
+
+8.SPECIFIC OCCURENCE OF ELEMENT
+import java.util.*;
+class Node{
+    int data;
+    Node next,pre;
+    Node(int d){
+        this.data = d;
+        this.next = null;
+        this.pre = null;
+    }
+    
+}
+public class Main
+{
+    Node head, tail;
+    void insert(int d){
+        Node n = new Node(d);
+        if(head == null){
+            head = n;
+            tail = n;
+        }
+        else{
+            tail.next = n;
+            n.pre = tail;
+            tail = n;
+        }
+        
+    }
+    void display(int s){
+        int count =0;
+        if(head == null){
+            System.out.println("EMPTY LINKED LIST");
+            return;
+        }
+        else{
+            Node tail = head;
+            while(tail!=null){
+                if(tail.data == s)
+                count++;
+                tail = tail.next;
+            }
+            System.out.println("SPECIFIC OCCURENCE OF ELEMENT IS: "+count);
+        }
+    }
+	public static void main(String[] args) {
+	Scanner sc = new Scanner(System.in);
+	int n  = sc.nextInt();
+	Main m = new Main();
+	for(int i =0;i<n;i++){
+	    int d = sc.nextInt();
+	    m.insert(d);
+	}
+	int s = sc.nextInt();
+	m.display(s);
+	}
+}
+OP:
+5
+1 1 2 2 2
+3
+SPECIFIC OCCURENCE OF ELEMENT IS: 0
