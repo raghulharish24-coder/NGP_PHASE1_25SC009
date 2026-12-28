@@ -516,3 +516,61 @@ OP:
 1 1 2 2 2
 3
 SPECIFIC OCCURENCE OF ELEMENT IS: 0
+
+9.
+import java.util.*;
+class Node{
+    int data;
+    Node next,pre;
+    Node(int d){
+        this.data = d;
+        this.next = null;
+    }
+    
+}
+public class Main
+{
+    Node head, tail;
+    void insert(int d){
+        Node n = new Node(d);
+        if(head == null){
+            head = n;
+            tail = n;
+            tail.next = head;
+        }
+        else{
+            tail.next = n;
+            tail = n;
+            tail.next = head;
+        }
+        
+    }
+    void display(){
+        if(head == null){
+            System.out.println("EMPTY LINKED LIST");
+            return;
+        }
+        else{
+            Node tail = head;
+            do{
+                System.out.print(tail.data+" ");
+                tail = tail.next;
+            }
+            while(tail!=head);
+        }
+    }
+	public static void main(String[] args) {
+	Scanner sc = new Scanner(System.in);
+	int n  = sc.nextInt();
+	Main m = new Main();
+	for(int i =0;i<n;i++){
+	    int d = sc.nextInt();
+	    m.insert(d);
+	}
+	m.display();
+	}
+}
+OP:
+5
+1 2 3 4 5
+1 2 3 4 5 
