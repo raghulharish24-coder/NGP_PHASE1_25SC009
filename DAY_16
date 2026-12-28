@@ -1,3 +1,4 @@
+1.LINKED LIST
 import java.util.*;
 class Node{
     int data;
@@ -50,3 +51,5 @@ public class Main
 OP:
 1 2 3 4 5 6 -1
 1 2 3 4 5 6 
+
+2.SUM OF NODES
