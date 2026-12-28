@@ -1,1 +1,171 @@
+HEAD RECURSION:
+import java.util.*;
+class Main{
+   static void display(int n){
+       if(n>0){
+        display(n-1);
+        System.out.println(n+" ");}
+    }
+public static void main(String[] args){
+    Scanner sc=new Scanner(System.in);
+    int n=sc.nextInt();
+    display(n);
+}
+}
+OUTPUT:
+3
+1
+2
+3
 
+TAIL RECURSION:
+import java.util.*;
+class Main{
+   static void display(int n){
+       if(n>0){
+        System.out.println(n+" ");
+        display(n-1);}
+    }
+public static void main(String[] args){
+    Scanner sc=new Scanner(System.in);
+    int n=sc.nextInt();
+    display(n);
+}
+}
+OUTPUT:
+3
+
+SUM OF N NATURAL NUMBERS:
+import java.util.*;
+class Main{
+   static void display(int n){
+       int c=0;
+       if(n>0){
+           c+=n*(n+1)/2;
+        }
+        System.out.println(c+" ");
+    }
+public static void main(String[] args){
+    Scanner sc=new Scanner(System.in);
+    int n=sc.nextInt();
+    display(n);
+}
+}
+OUTPUT:
+5
+15
+
+3 
+2 
+1 
+
+FACTORIAL OF N NATURAL NUMBER:
+import java.util.*;
+class Main{
+   static int fact(int n){
+       if(n==0 || n==1)
+       return 1;
+       return n*fact(n-1);
+    }
+public static void main(String[] args){
+    Scanner sc=new Scanner(System.in);
+    int n=sc.nextInt();
+    System.out.println(fact(n));
+}
+}
+OUTPUT:
+5
+120
+
+FIBONACCI SERIES:
+import java.util.*;
+class Main{
+   static int fib(int n){
+       if(n==0 || n==1)
+       return n;
+       return fib(n-1)+fib(n-2);
+    }
+public static void main(String[] args){
+    Scanner sc=new Scanner(System.in);
+    int n=sc.nextInt();
+    System.out.println(fib(n));
+}
+} 
+OUTPUT:
+7
+13
+
+PRODUCT OF DIGIT:
+import java.util.*;
+class Main{
+    static void p(int n){
+        int c=1;
+        while(n>0){
+     int d=n%10;
+     n/=10;
+     c*=d;
+    }
+    System.out.println(c);
+    }
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        p(n);
+    }
+}
+OUTPUT:
+123
+6
+
+import java.util.*;
+class Main{
+    static int p(int n){
+     if(n==0)
+     return 1;
+     int r=p(n/10);
+     return r*(n%10);
+    }
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        System.out.println(p(n));
+    }
+}
+
+COUNT NO OF DIGITS:
+import java.util.*;
+class Main{
+    static int p(int a){
+        if(a==0)
+        return 0;
+        int c=0;
+        while(a!=0){
+        a/=10;
+            c++;}
+        return c;
+        }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int a=sc.nextInt();
+        System.out.println(p(a));
+    }
+}
+OUTPUT:
+123
+3
+
+import java.util.*;
+	class Main{
+	    static int p(int a,int b){
+	        if(b==0)
+	        return 1;
+	        return a*p(a,b-1);
+	        //return (int)Math.pow(a,b);
+	    }
+	    public static void main (String[] args) {
+	        Scanner sc=new Scanner(System.in);
+	        int a=sc.nextInt();
+     int b=sc.nextInt();
+     System.out.println(p(a,b));
+	    }
+	}
