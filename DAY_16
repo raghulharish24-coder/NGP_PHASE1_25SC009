@@ -107,3 +107,230 @@ OP:
 1 2 3
 -1
 6
+
+3.COUNT OF ODD AND EVEN
+
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node(int d){
+        this.data = d;
+        this.next = null;
+    }
+}
+class Main{
+    Node head,tail;
+    void insert(int data){
+        Node n = new Node(data);
+        if(head == null){
+            head = n;
+            tail =n;
+        }
+        else{
+            tail.next = n;
+            tail = n;
+        }
+    }
+    void sum(){
+        int e=0,o=0;
+        if(head == null){
+            System.out.println("EMPTY");
+            return;
+        }
+        else{
+        Node tail = head;
+        while(tail!=null){
+            if(tail.data%2==0)
+            e++;
+            else
+            o++;
+            tail = tail.next;
+        }
+        System.out.println("EVEN COUNT :"+e+" ODD COUNT :"+o);
+        }
+    }
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int d = sc.nextInt();
+        Main m = new Main();
+        while(d!=-1){
+            m.insert(d);
+            d = sc.nextInt();
+        }
+        m.sum();
+    }
+}
+OP:
+1 2 3 4 5
+-1
+EVEN COUNT :2 ODD COUNT :3
+
+4.FIND THE MAX ELEMENT
+
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node(int d){
+        this.data = d;
+        this.next = null;
+    }
+}
+class Main{
+    Node head,tail;
+    void insert(int data){
+        Node n = new Node(data);
+        if(head == null){
+            head = n;
+            tail =n;
+        }
+        else{
+            tail.next = n;
+            tail = n;
+        }
+    }
+    void sum(){
+        int e=0;
+        if(head == null){
+            System.out.println("EMPTY");
+            return;
+        }
+        else{
+        Node tail = head;
+        while(tail!=null){
+            if(tail.data>e)
+            e= tail.data;
+            tail = tail.next;
+        }
+        System.out.println("MAX ELEMENT: "+e);
+        }
+    }
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int d = sc.nextInt();
+        Main m = new Main();
+        while(d!=-1){
+            m.insert(d);
+            d = sc.nextInt();
+        }
+        m.sum();
+    }
+}
+OP:
+1 2 3 4 5
+-1
+MAX ELEMENT: 5
+
+4.FIND THE MAX ELEMENT
+
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node(int d){
+        this.data = d;
+        this.next = null;
+    }
+}
+class Main{
+    Node head,tail;
+    void insert(int data){
+        Node n = new Node(data);
+        if(head == null){
+            head = n;
+            tail =n;
+        }
+        else{
+            tail.next = n;
+            tail = n;
+        }
+    }
+    void sum(){
+        int e=Integer.MAX_VALUE;
+        if(head == null){
+            System.out.println("EMPTY");
+            return;
+        }
+        else{
+        Node tail = head;
+        while(tail!=null){
+            if(tail.data<e)
+            e= tail.data;
+            tail = tail.next;
+        }
+        System.out.println("MIN ELEMENT: "+e);
+        }
+    }
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int d = sc.nextInt();
+        Main m = new Main();
+        while(d!=-1){
+            m.insert(d);
+            d = sc.nextInt();
+        }
+        m.sum();
+    }
+}
+OP:
+1 2 3 4 5
+-1
+MIN ELEMENT: 1
+
+5.DOUBLY LINKED LIST
+import java.util.*;
+class Node{
+    int data;
+    Node next,pre;
+    Node(int d){
+        this.data = d;
+        this.next = null;
+        this.pre = null;
+    }
+    
+}
+public class Main
+{
+    Node head, tail;
+    void insert(int d){
+        Node n = new Node(d);
+        if(head == null){
+            head = n;
+            tail = n;
+        }
+        else{
+            tail.next = n;
+            n.pre = tail;
+            tail = n;
+        }
+        
+    }
+    void display(){
+        if(head == null){
+            System.out.println("EMPTY LINKED LIST");
+            return;
+        }
+        else{
+            Node tail = head;
+            while(tail!=null){
+                System.out.print(tail.data+" ");
+                tail = tail.next;
+            }
+        }
+    }
+	public static void main(String[] args) {
+	Scanner sc = new Scanner(System.in);
+	int d = sc.nextInt();
+	Main m = new Main();
+	while(d!=-1){
+	    m.insert(d);
+	    d = sc.nextInt();
+	}
+	m.display();
+	}
+}
+OP:
+1 2 3 4 5
+-1
+1 2 3 4 5 
