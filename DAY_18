@@ -451,3 +451,129 @@ Enter the choice:
 4.EXIT
 Enter the choice:
 4
+
+QUEUE USING LINKED LIST 
+
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node(int d){
+        this.data = d;
+        this.next = null;
+    }
+}
+class Queue{
+    Node rear,front;
+    
+    void enqueue(int d){
+        Node n = new Node(d);
+        if(rear ==null){
+            rear = front = n;
+        }
+        else{
+            rear.next = n;
+            rear = n;
+        }
+    }
+    void dequeue(){
+        if(front== null){
+            System.out.println("Queue is Empty");
+            return;
+        }
+        else{
+        System.out.println(front.data+" ");
+        front = front.next;}
+    }
+    void display(){
+        if(front==null){
+            System.out.println("Queue is empty");
+            return;
+        }
+        else{
+        Node temp = front;
+        while(temp !=null){
+            System.out.print(temp.data+" ");
+            temp = temp.next;
+        }
+            System.out.println();
+        }
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        //int n = sc.nextInt();
+        Queue q = new Queue();
+        while(true){
+            System.out.println("1.ENQUEUE");
+            System.out.println("2.DEQUEUE");
+            System.out.println("3.DISPLAY");
+            System.out.println("4.EXIT");
+            System.out.println("Enter the choice:");
+            int c = sc.nextInt();
+            switch(c){
+                case 1 :
+                    System.out.println("Enter the element to insert:");
+                    int d = sc.nextInt();
+                    q.enqueue(d);
+                    break;
+                case 2:
+                    q.dequeue();
+                    break;
+                case 3:
+                    q.display();
+                    break;
+                case 4:
+                    return;
+                default:
+                System.out.println("Invalid Choice:");
+                    
+            }
+        }
+    }
+}
+OP:
+1.ENQUEUE
+2.DEQUEUE
+3.DISPLAY
+4.EXIT
+Enter the choice:
+1
+Enter the element to insert:
+10
+1.ENQUEUE
+2.DEQUEUE
+3.DISPLAY
+4.EXIT
+Enter the choice:
+1
+Enter the element to insert:
+20
+1.ENQUEUE
+2.DEQUEUE
+3.DISPLAY
+4.EXIT
+Enter the choice:
+3
+10 20 
+1.ENQUEUE
+2.DEQUEUE
+3.DISPLAY
+4.EXIT
+Enter the choice:
+2
+10 
+1.ENQUEUE
+2.DEQUEUE
+3.DISPLAY
+4.EXIT
+Enter the choice:
+3
+20 
+1.ENQUEUE
+2.DEQUEUE
+3.DISPLAY
+4.EXIT
+Enter the choice:
+4
