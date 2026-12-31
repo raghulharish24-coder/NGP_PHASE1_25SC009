@@ -99,3 +99,120 @@ OP:
 hello
 The reverse of the string is: 
 olleh
+
+3.QUEUE USING THE 2 STACK
+
+import java.util.*;
+class Queue{
+    Stack<Integer> s1 = new Stack();
+    Stack<Integer> s2 = new Stack();
+    void push(int d){
+        s1.push(d);
+    }
+    int pop(){
+    if(s2.isEmpty()){
+        while(!s1.isEmpty()){
+            s2.push(s1.pop());
+        }
+    }
+    return s2.pop();
+}
+    int peek(){
+       if(s2.isEmpty()){
+           while(!s1.isEmpty()){
+               s2.push(s1.pop());
+           }
+       }
+       return s2.peek();
+    }
+    boolean empty(){
+        return s1.isEmpty() && s2.isEmpty();
+    }
+}
+class Main{
+    public static void main(String[]args){
+        Scanner sc = new Scanner(System.in);
+        Queue q = new Queue();
+        while(true){
+            System.out.println("1.PUSH");
+            System.out.println("2.Pop");
+            System.out.println("3.Peek");
+            System.out.println("4.Empty");
+            System.out.println("5.Exit");
+            System.out.println("Enter the choice");
+            int c = sc.nextInt();
+            switch(c){
+                case 1:
+                    System.out.println("Enter the Element");
+                    int d = sc.nextInt();
+                    q.push(d);
+                    System.out.println(d+" inserted");
+                    break;
+                    case 2:
+                        if(!q.empty()){
+                        System.out.println("deleted"+q.pop());}
+                        else{
+                        System.out.println("Queue is Empty");}
+                        break;
+                        case 3:
+                            if(!q.empty()){
+                            System.out.println("front"+q.peek());}
+                            else{
+                            System.out.println("Queue is Empty");}
+                            break;
+                            case 4:
+                                System.out.println(q.empty());
+                            case 5:
+                                return;
+                                default:
+                                System.out.println("Invalid Choice");
+                                break;
+                            
+            }
+        }
+    }
+}
+OP:
+1.PUSH
+2.Pop
+3.Peek
+4.Empty
+5.Exit
+Enter the choice
+1
+Enter the Element
+10
+10 inserted
+1.PUSH
+2.Pop
+3.Peek
+4.Empty
+5.Exit
+Enter the choice
+1
+Enter the Element
+20
+20 inserted
+1.PUSH
+2.Pop
+3.Peek
+4.Empty
+5.Exit
+Enter the choice
+3
+front10
+1.PUSH
+2.Pop
+3.Peek
+4.Empty
+5.Exit
+Enter the choice
+2
+deleted10
+1.PUSH
+2.Pop
+3.Peek
+4.Empty
+5.Exit
+Enter the choice
+5
